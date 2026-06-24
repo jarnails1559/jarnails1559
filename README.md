@@ -9,8 +9,7 @@
 
 <p align="center">
   <a href="https://jaxs.indevs.in"><img src="https://img.shields.io/badge/portfolio-jaxs.indevs.in-a78bfa?style=flat-square&labelColor=0b0a12" alt="Portfolio"/></a>&nbsp;
-  <a href="https://www.linkedin.com/in/jarnail-singh-279231345"><img src="https://img.shields.io/badge/linkedin-connect-38bdf8?style=flat-square&labelColor=0b0a12&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=jarnails1559&style=flat-square&color=818cf8&label=visitors" alt="Visitors"/>
+  <a href="https://www.linkedin.com/in/jarnail-singh-279231345"><img src="https://img.shields.io/badge/linkedin-connect-38bdf8?style=flat-square&labelColor=0b0a12&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 &nbsp;
@@ -53,12 +52,9 @@ with a stubborn bias toward interfaces that are genuinely clean.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## ⟢ the numbers
+## ⟢ all systems online
 
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=jarnails1559&show_icons=true&hide_border=true&bg_color=0b0a12&title_color=a78bfa&icon_color=38bdf8&text_color=c9c9d1&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jarnails1559&layout=compact&hide_border=true&bg_color=0b0a12&title_color=a78bfa&text_color=c9c9d1&langs_count=8" alt="Top languages" />
-</div>
+<img src="./assets/status.svg" width="100%" alt="JAXS deployment status — AURA, BAISKOP and Jaxsify all live" />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 

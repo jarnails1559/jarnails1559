@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" fill="none" role="img" aria-label="JAXS deployment status — all systems live">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0a12"/>
+      <stop offset="1" stop-color="#08080f"/>
+    </linearGradient>
+    <linearGradient id="sg" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="sglow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(860 250) scale(380 250)">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sdots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.6" cy="1.6" r="1.6" fill="#ffffff" fill-opacity="0.04"/>
+    </pattern>
+    <clipPath id="scard"><rect x="0" y="0" width="1000" height="250" rx="22"/></clipPath>
+    <style>
+      .sb{ fill:url(#sg); transform-box:fill-box; transform-origin:center bottom; animation:sb 1.5s ease-in-out infinite; }
+      .r1 .sb{ animation-duration:1.5s; } .r2 .sb{ animation-duration:1.9s; } .r3 .sb{ animation-duration:1.25s; }
+      .sb:nth-child(2n){ animation-delay:-.5s; }
+      .sb:nth-child(3n){ animation-delay:-.9s; }
+      .sb:nth-child(4n){ animation-delay:-.3s; }
+      .sb:nth-child(5n){ animation-delay:-1.1s; }
+      @keyframes sb{ 0%,100%{ transform:scaleY(.3);} 50%{ transform:scaleY(1);} }
+      .live{ fill:#34d399; transform-box:fill-box; transform-origin:center; animation:lp 1.6s ease-in-out infinite; }
+      .live.b{ animation-delay:-.5s; } .live.c{ animation-delay:-1s; }
+      .op{ fill:#34d399; transform-box:fill-box; transform-origin:center; animation:lp 1.8s ease-in-out infinite; }
+      @keyframes lp{ 0%,100%{ opacity:.45; transform:scale(.8);} 50%{ opacity:1; transform:scale(1.18);} }
+      .hdr{ font:600 14px 'JetBrains Mono','SF Mono',ui-monospace,monospace; letter-spacing:3px; }
+      .nm{ font:700 18px 'JetBrains Mono','SF Mono',ui-monospace,monospace; fill:#f5f5f7; letter-spacing:1px; }
+      .sub{ font:400 12px 'JetBrains Mono',ui-monospace,monospace; fill:#7e8493; letter-spacing:1px; }
+      .lv{ font:700 12px 'JetBrains Mono',ui-monospace,monospace; fill:#34d399; letter-spacing:2px; }
+      .up{ font:400 12px 'JetBrains Mono',ui-monospace,monospace; fill:#7e8493; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#scard)">
+    <rect width="1000" height="250" fill="url(#sbg)"/>
+    <rect width="1000" height="250" fill="url(#sdots)"/>
+    <rect width="1000" height="250" fill="url(#sglow)"/>
+  </g>
+
+  <text class="hdr" x="44" y="44" fill="#38bdf8">JAXS · DEPLOYMENT STATUS</text>
+  <circle class="op" cx="704" cy="40" r="5"/>
+  <text class="hdr" x="718" y="44" fill="#34d399" font-size="12">ALL SYSTEMS OPERATIONAL</text>
+  <line x1="44" y1="60" x2="956" y2="60" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- Row 1: AURA -->
+  <text class="nm" x="44" y="114">AURA</text>
+  <text class="sub" x="120" y="114">on-device sentiment · webassembly</text>
+  <g class="r1">
+    <rect class="sb" x="540" y="92" width="7" height="26" rx="2"/><rect class="sb" x="557" y="92" width="7" height="26" rx="2"/><rect class="sb" x="574" y="92" width="7" height="26" rx="2"/><rect class="sb" x="591" y="92" width="7" height="26" rx="2"/><rect class="sb" x="608" y="92" width="7" height="26" rx="2"/><rect class="sb" x="625" y="92" width="7" height="26" rx="2"/><rect class="sb" x="642" y="92" width="7" height="26" rx="2"/><rect class="sb" x="659" y="92" width="7" height="26" rx="2"/><rect class="sb" x="676" y="92" width="7" height="26" rx="2"/><rect class="sb" x="693" y="92" width="7" height="26" rx="2"/><rect class="sb" x="710" y="92" width="7" height="26" rx="2"/><rect class="sb" x="727" y="92" width="7" height="26" rx="2"/><rect class="sb" x="744" y="92" width="7" height="26" rx="2"/><rect class="sb" x="761" y="92" width="7" height="26" rx="2"/>
+  </g>
+  <circle class="live" cx="822" cy="106" r="4"/>
+  <text class="lv" x="836" y="114">LIVE</text>
+  <text class="up" x="884" y="114">· 100%</text>
+
+  <!-- Row 2: BAISKOP -->
+  <text class="nm" x="44" y="166">BAISKOP</text>
+  <text class="sub" x="148" y="166">streaming aggregator · 8 providers</text>
+  <g class="r2">
+    <rect class="sb" x="540" y="144" width="7" height="26" rx="2"/><rect class="sb" x="557" y="144" width="7" height="26" rx="2"/><rect class="sb" x="574" y="144" width="7" height="26" rx="2"/><rect class="sb" x="591" y="144" width="7" height="26" rx="2"/><rect class="sb" x="608" y="144" width="7" height="26" rx="2"/><rect class="sb" x="625" y="144" width="7" height="26" rx="2"/><rect class="sb" x="642" y="144" width="7" height="26" rx="2"/><rect class="sb" x="659" y="144" width="7" height="26" rx="2"/><rect class="sb" x="676" y="144" width="7" height="26" rx="2"/><rect class="sb" x="693" y="144" width="7" height="26" rx="2"/><rect class="sb" x="710" y="144" width="7" height="26" rx="2"/><rect class="sb" x="727" y="144" width="7" height="26" rx="2"/><rect class="sb" x="744" y="144" width="7" height="26" rx="2"/><rect class="sb" x="761" y="144" width="7" height="26" rx="2"/>
+  </g>
+  <circle class="live b" cx="822" cy="158" r="4"/>
+  <text class="lv" x="836" y="166">LIVE</text>
+  <text class="up" x="884" y="166">· 100%</text>
+
+  <!-- Row 3: JAXSIFY -->
+  <text class="nm" x="44" y="218">JAXSIFY</text>
+  <text class="sub" x="148" y="218">music streaming · react + vite</text>
+  <g class="r3">
+    <rect class="sb" x="540" y="196" width="7" height="26" rx="2"/><rect class="sb" x="557" y="196" width="7" height="26" rx="2"/><rect class="sb" x="574" y="196" width="7" height="26" rx="2"/><rect class="sb" x="591" y="196" width="7" height="26" rx="2"/><rect class="sb" x="608" y="196" width="7" height="26" rx="2"/><rect class="sb" x="625" y="196" width="7" height="26" rx="2"/><rect class="sb" x="642" y="196" width="7" height="26" rx="2"/><rect class="sb" x="659" y="196" width="7" height="26" rx="2"/><rect class="sb" x="676" y="196" width="7" height="26" rx="2"/><rect class="sb" x="693" y="196" width="7" height="26" rx="2"/><rect class="sb" x="710" y="196" width="7" height="26" rx="2"/><rect class="sb" x="727" y="196" width="7" height="26" rx="2"/><rect class="sb" x="744" y="196" width="7" height="26" rx="2"/><rect class="sb" x="761" y="196" width="7" height="26" rx="2"/>
+  </g>
+  <circle class="live c" cx="822" cy="210" r="4"/>
+  <text class="lv" x="836" y="218">LIVE</text>
+  <text class="up" x="884" y="218">· 100%</text>
+</svg>
